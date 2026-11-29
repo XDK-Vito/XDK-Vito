@@ -15,6 +15,12 @@
 
 ---
 
+## 🏆 Trophées · Trophies
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=XDK-Vito&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=-1&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="Trophées GitHub de XDK-Vito">
+</p>
+
 ## 🎮 Nos projets · Our projects
 
 | | Projet · Project | Français | English |
